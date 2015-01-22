@@ -1,3 +1,3 @@
-Ionic
+Ionic - "Bootstrap for native"
 
-Phonegap
+Phonegap or Cordova - native wrapper
