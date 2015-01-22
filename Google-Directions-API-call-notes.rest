@@ -1,3 +1,6 @@
+more info:  https://developers.google.com/maps/documentation/javascript/directions
+
+
 A google direction request: 
 
 https://maps.googleapis.com/maps/api/directions/json?origin=944+Market+Street,San+Francisco,CA&destination=174+Ellis+Street,San+Francisco,CA&mode=walking&key=API_key
@@ -6,21 +9,7 @@ same request with lat,long instead of addresses:
 
 https://maps.googleapis.com/maps/api/directions/json?origin=37.7854137,-122.4085524&destination=37.7853691,-122.4090658&mode=walking&key=API_key
 
-the object literal:
-{
-  origin: LatLng | String,
-  destination: LatLng | String,
-  travelMode: TravelMode,
-  transitOptions: TransitOptions,
-  unitSystem: UnitSystem,
-  durationInTraffic: Boolean,
-  waypoints[]: DirectionsWaypoint,
-  optimizeWaypoints: Boolean,
-  provideRouteAlternatives: Boolean,
-  avoidHighways: Boolean,
-  avoidTolls: Boolean,
-  region: String
-}
+
 
 the return object in json:
 
