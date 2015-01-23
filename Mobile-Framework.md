@@ -11,7 +11,7 @@ The following link shows the multiple ways in which you can test the app, whethe
 
 * http://ionicframework.com/docs/guide/testing.html
 
-We began this project with an Ionic app template.  Below details which of the app files are template that you should ignore and which ones are editable and how they are connected in the app:
+We began this project with an Ionic app template.  Below details which of the app files are templateS that you can ignore and which ones are editable:
 
 * TO ADD TO
 
