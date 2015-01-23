@@ -2,7 +2,7 @@ We have utilized Ionic (built with Angular, html5, etc.) and Cordova as our mobi
 
 * http://ionicframework.com/docs/
 
-We utilized the following tutorials from the Ionic team to get started and set up our development environment.  We suggest anyone knew to Ionic to review the information in these links:
+We utilized the following tutorials from the Ionic team to get started and set up our development environment.  We suggest anyone new to Ionic to review the information in these links:
 
 * https://www.youtube.com/watch?v=C-UwOWB9Io4&feature=youtu.be
 * http://ionicframework.com/getting-started/
