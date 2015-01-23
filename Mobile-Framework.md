@@ -1,4 +1,4 @@
-We have utilized Ionic (built with Angular, html5, etc.) and Cordova as our mobile development framework.  A link to the Ionic documentation is below:
+We have utilized Ionic (uses Angular, html5, etc.) and Cordova as our mobile development framework.  A link to the Ionic documentation is below:
 
 * http://ionicframework.com/docs/
 
