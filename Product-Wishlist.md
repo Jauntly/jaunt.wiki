@@ -14,10 +14,10 @@ Wish list of next steps.  In general, really building out the user experience th
     - invite friends to join on jaunts
     - follow other users
 
-
-
 # Other
 
+* Search
+    - filter can be taken to 2.0
 * GPS
     - create jaunts via GPS
     - data has turn by turn navigation, but this is not being utilized
